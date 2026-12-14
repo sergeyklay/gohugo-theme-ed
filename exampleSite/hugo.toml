@@ -143,9 +143,9 @@ enableRobotsTXT = true
 
 [languages]
   [languages.en]
-    languageCode = 'en'
-    languageDirection = 'ltr'
-    languageName = 'English'
+    locale = 'en'
+    direction = 'ltr'
+    label = 'English'
     weight = 1
 
 # For more see https://gohugo.io/content-management/menus/
