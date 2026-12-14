@@ -6,8 +6,8 @@
   "name": {{ site.Title | htmlUnescape | jsonify }},
   {{ with site.Params.tagline }}"short_name": {{ . | htmlUnescape | jsonify }},{{ end }}
   {{ with site.Params.description }}"description": {{ . | htmlUnescape | jsonify }},{{ end }}
-  "lang": "{{ site.Language.LanguageCode }}",
-  "dir": "{{ or site.Language.LanguageDirection `ltr` }}",
+  "lang": "{{ site.Language.Locale }}",
+  "dir": "{{ or site.Language.Direction `ltr` }}",
   "start_url": {{ (printf "/%s" $url) | jsonify }},
   "display": "fullscreen",
   "theme_color": "#ffffff",
