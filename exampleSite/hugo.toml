@@ -2,7 +2,7 @@
 baseURL = 'Ed.'
 
 # A "copyright"-line to be added to RSS/Atom files and the footer.
-copyright = '© 2019-2024 Serghei Iakovlev'
+copyright = '© 2019-2026 Serghei Iakovlev'
 
 # Keep title short to prevent overflow.
 # There’s no official guidance on this, but 40 characters for
@@ -312,7 +312,7 @@ enableRobotsTXT = true
 [module]
   [module.hugoVersion]
     extended = true
-    min = '0.147.8'
+    min = '0.172.0'
   [[module.imports]]
     # Use full path to theme's repository. This is replaced in go.mod for
     # exampleSite to point to the directory above.

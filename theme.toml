@@ -44,7 +44,7 @@ features = [
   "simple"
 ]
 
-min_version = "0.147.8"
+min_version = "0.172.0"
 
 # If the theme has a single author.
 [author]

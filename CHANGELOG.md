@@ -9,6 +9,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
+- Raised the minimum required Hugo version from 0.147.8 to 0.172.0
+  ([#437](https://github.com/sergeyklay/gohugo-theme-ed/pull/437)).
+
 - Raised the minimum required Node.js version for development from 20 to
   24.15.0. Node.js 20 reached end of life on 2026-04-30 and can no longer
   run the theme's dev dependencies. This affects contributors only; building
