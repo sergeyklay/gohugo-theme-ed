@@ -9,7 +9,7 @@
   publish = 'public'
 
 [build.environment]
-  HUGO_VERSION = '0.147.8'
+  HUGO_VERSION = '0.172.0'
   HUGO_ENABLEGITINFO = 'true'
   # Must satisfy the "engines.node" constraint in package.json, otherwise
   # the dev dependencies installed here will not run.

@@ -27,7 +27,7 @@ jobs:
 
       matrix:
         hugo-version:
-          - "0.147.8"
+          - "0.172.0"
           - latest
 
     steps:
