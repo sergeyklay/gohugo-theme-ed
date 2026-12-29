@@ -4,4 +4,4 @@ go 1.18
 
 replace github.com/sergeyklay/gohugo-theme-ed => ../
 
-require github.com/sergeyklay/gohugo-theme-ed v0.9.0 // indirect
+require github.com/sergeyklay/gohugo-theme-ed v0.10.0 // indirect
