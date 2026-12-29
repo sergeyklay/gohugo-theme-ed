@@ -1,6 +1,5 @@
 module:
   hugoVersion:
-    extended: true
     min: "0.172.0"
 
   imports:

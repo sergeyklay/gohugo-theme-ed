@@ -311,7 +311,6 @@ enableRobotsTXT = true
 
 [module]
   [module.hugoVersion]
-    extended = true
     min = '0.172.0'
   [[module.imports]]
     # Use full path to theme's repository. This is replaced in go.mod for
