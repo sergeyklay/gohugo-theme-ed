@@ -137,8 +137,8 @@ form input:-moz-ui-invalid {
   }
 
   &:hover {
-    background: adjust-hue(#404040,15%);
-    border-color: adjust-hue(#404040,15%);
+    background: #404040;
+    border-color: #404040;
     color: #fff;
   }
 

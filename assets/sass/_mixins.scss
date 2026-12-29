@@ -1,3 +1,5 @@
+@use "sass:color";
+
 // - - - - - - - - - - - - - - - - - -
 // Mixins
 // - - - - - - - - - - - - - - - - - -
@@ -102,19 +104,19 @@ $break-desktop: 1600px;
 
 @mixin input-placeholder($color, $alpha) {
   ::-webkit-input-placeholder {
-    color: lighten($color, $alpha);
+    color: color.adjust($color, $lightness: $alpha);
   }
 
   ::-moz-placeholder {
-    color: lighten($color, $alpha);
+    color: color.adjust($color, $lightness: $alpha);
   }
 
   :-ms-input-placeholder {
-    color: lighten($color, $alpha);
+    color: color.adjust($color, $lightness: $alpha);
   }
 
   :-moz-placeholder {
-    color: lighten($color, $alpha);
+    color: color.adjust($color, $lightness: $alpha);
   }
 }
 
