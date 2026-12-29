@@ -9,7 +9,8 @@ updates:
     schedule:
       interval: weekly
       day: tuesday
-    target-branch: main
+    # Do not set target-branch: it stops the options in this section from
+    # applying to security updates.
     assignees: [cicdbot]
     open-pull-requests-limit: 10
     labels:
@@ -23,6 +24,12 @@ updates:
         update-types:
           - minor
           - patch
+        patterns:
+          - "*"
+      # CI audits the whole dependency tree, so separate security PRs
+      # block each other until all of the fixes are merged.
+      npm-security:
+        applies-to: security-updates
         patterns:
           - "*"
     ignore:
