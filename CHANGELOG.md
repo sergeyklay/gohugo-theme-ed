@@ -11,11 +11,15 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 - Raised the minimum required Hugo version from 0.147.8 to 0.172.0
   ([#437](https://github.com/sergeyklay/gohugo-theme-ed/pull/437)).
-
+- Overriding the theme's Sass files now requires [Dart Sass](https://gohugo.io/functions/css/sass/#dart-sass); without it Hugo uses the prebuilt default styles and ignores the overrides ([#437](https://github.com/sergeyklay/gohugo-theme-ed/pull/437)).
 - Raised the minimum required Node.js version for development from 20 to
   24.15.0. Node.js 20 reached end of life on 2026-04-30 and can no longer
   run the theme's dev dependencies. This affects contributors only; building
   a site with the theme still requires Hugo alone.
+
+### Fixed
+
+- Building a site no longer fails on Hugo versions that removed `.Site.Languages` ([#437](https://github.com/sergeyklay/gohugo-theme-ed/pull/437)).
 
 ## [v0.9.0](https://github.com/sergeyklay/gohugo-theme-ed/compare/v0.8.1...v0.9.0)
 

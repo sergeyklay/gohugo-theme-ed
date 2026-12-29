@@ -194,7 +194,7 @@ or:
 {{</* indent 6 */>}} Fallen cold and dead.
 ```
 
-The `{{</* indent 3 */>}}` is what we need to in order to indicate the indent value for that line. Values can range from 1-10. You can expand the range or adjust the values in the custom stylesheet file. Ed is customized by creating stylesheet files in `assets/css/extended/*.css` at project wide level.
+The `{{</* indent 3 */>}}` is what we need to in order to indicate the indent value for that line. Values can range from 1-10. You can expand the range or adjust the values in the custom stylesheet file. Ed is customized by creating stylesheet files in `assets/css/extended/*.css` at project wide level. If you override the theme's Sass files in `assets/sass` instead, install {{< link src="https://gohugo.io/functions/css/sass/#dart-sass" class="external" target="_blank" hreflang="en" rel="noopener noreferrer" >}}Dart Sass{{< /link >}}, otherwise Hugo ignores your changes and uses the prebuilt default styles.
 
 The example from Raisin in the Sun shows us that we don't need much special markup for theater as long as we use CAPITAL LETTERS for speakers. Italics for directions are easy enough. Just use `*` around the words you want to italicize.
 
